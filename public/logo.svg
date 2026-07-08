@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="tealGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0F7A6E"/>
+      <stop offset="100%" stop-color="#0a5d54"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Outer circle (teal badge) -->
+  <circle cx="100" cy="100" r="95" fill="url(#tealGradient)" stroke="#FFFFFF" stroke-width="3"/>
+  
+  <!-- Inner ring -->
+  <circle cx="100" cy="100" r="88" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-opacity="0.35"/>
+
+  <!-- Crossed tools (wrench + screwdriver) forming an X behind the P -->
+  <g stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.9">
+    <!-- Wrench (diagonal from bottom-left to top-right) -->
+    <line x1="68" y1="132" x2="120" y2="80"/>
+    <!-- Wrench head (open-end) -->
+    <path d="M 118 82 L 126 74 L 132 80 L 124 88" fill="#FFFFFF" fill-opacity="0.9"/>
+    <!-- Wrench handle end -->
+    <circle cx="68" cy="132" r="3" fill="#FFFFFF" fill-opacity="0.9" stroke="none"/>
+
+    <!-- Screwdriver (diagonal from top-left to bottom-right) -->
+    <line x1="80" y1="80" x2="132" y2="132"/>
+    <!-- Screwdriver handle -->
+    <rect x="128" y="128" width="12" height="8" rx="2" fill="#FFFFFF" fill-opacity="0.9" stroke="none" transform="rotate(45 134 132)"/>
+    <!-- Screwdriver tip -->
+    <path d="M 78 82 L 74 78 L 80 72 L 84 76 Z" fill="#FFFFFF" fill-opacity="0.9" stroke="none"/>
+  </g>
+
+  <!-- Bold P letter (overlaying the tools) -->
+  <text x="100" y="115" font-family="Poppins, Arial, sans-serif" font-size="80" font-weight="900" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle" letter-spacing="-4">P</text>
+
+  <!-- PINO wordmark -->
+  <text x="100" y="148" font-family="Poppins, Arial, sans-serif" font-size="18" font-weight="800" fill="#FFFFFF" text-anchor="middle" letter-spacing="3">PINO</text>
+
+  <!-- BIOMEDICAL SOLUTIONS subtitle -->
+  <text x="100" y="168" font-family="Inter, Arial, sans-serif" font-size="7.5" font-weight="500" fill="#FFFFFF" fill-opacity="0.9" text-anchor="middle" letter-spacing="1.8">BIOMEDICAL SOLUTIONS</text>
+</svg>

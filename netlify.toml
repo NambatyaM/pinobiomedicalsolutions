@@ -1,0 +1,9 @@
+[build]
+  command = "bun run build"
+  publish = ".next"
+
+[build.environment]
+  NEXT_VERSION = "16"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
