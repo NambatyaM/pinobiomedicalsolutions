@@ -19,13 +19,13 @@ const valueProps: ValueProp[] = [
     icon: ShieldCheck,
     title: "Certified Technicians",
     description:
-      "Our team holds recognized biomedical engineering certifications and receives ongoing training on the latest medical equipment technologies and safety standards.",
+      "Our small, dedicated team holds recognized biomedical engineering certifications and receives ongoing training on the latest medical equipment technologies and safety standards.",
   },
   {
     icon: Clock,
     title: "Fast Response Times",
     description:
-      "We understand that downtime costs lives. Our team prioritizes rapid emergency response to get your critical equipment back online as quickly as possible.",
+      "Being a focused team means we move quickly. We prioritize rapid emergency response to get your critical equipment back online as fast as possible.",
   },
   {
     icon: PackageCheck,
@@ -35,9 +35,9 @@ const valueProps: ValueProp[] = [
   },
   {
     icon: HeartHandshake,
-    title: "Ongoing Support",
+    title: "Personal Ongoing Support",
     description:
-      "Beyond the initial repair, we build long-term maintenance partnerships with healthcare facilities, providing scheduled service visits and priority support.",
+      "With 5 years of experience and 100+ parts serviced, we build long-term maintenance partnerships with healthcare facilities, providing scheduled service visits and priority support.",
   },
 ];
 
@@ -47,15 +47,24 @@ export function PinoWhyChoose() {
       {/* Decorative elements */}
       <div className="pointer-events-none absolute -left-20 top-0 h-72 w-72 rounded-full bg-[#0F7A6E]/20 blur-3xl" />
       <div className="pointer-events-none absolute -right-20 bottom-0 h-96 w-96 rounded-full bg-[#F59E0B]/10 blur-3xl" />
+      <div
+        className="pointer-events-none absolute inset-0 opacity-[0.04]"
+        style={{
+          backgroundImage:
+            "linear-gradient(rgba(255,255,255,0.5) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.5) 1px, transparent 1px)",
+          backgroundSize: "60px 60px",
+        }}
+      />
 
       <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Section header */}
         <div className="mx-auto max-w-3xl text-center reveal">
-          <span className="inline-block rounded-full bg-[#0F7A6E]/30 px-4 py-1.5 text-sm font-semibold uppercase tracking-wider text-[#5eead4]">
+          <span className="inline-flex items-center gap-2 rounded-full bg-[#0F7A6E]/30 px-4 py-1.5 text-sm font-semibold uppercase tracking-wider text-[#5eead4]">
+            <span className="h-1.5 w-1.5 rounded-full bg-[#5eead4]" />
             Why Choose Us
           </span>
           <h2 className="mt-4 font-heading text-3xl font-extrabold text-white sm:text-4xl lg:text-5xl">
-            Trusted by Healthcare Facilities Across East Africa
+            A Small Team With a Big Commitment to Quality
           </h2>
           <p className="mt-6 text-lg leading-relaxed text-slate-300">
             Healthcare providers choose PINO Biomedical Solutions because we
@@ -73,10 +82,13 @@ export function PinoWhyChoose() {
             return (
               <div
                 key={prop.title}
-                className="reveal group rounded-2xl border border-white/10 bg-white/5 p-8 backdrop-blur-sm transition-all hover:border-[#0F7A6E]/40 hover:bg-white/10"
+                className="reveal group relative rounded-2xl border border-white/10 bg-white/5 p-8 backdrop-blur-sm transition-all hover:border-[#0F7A6E]/40 hover:bg-white/10"
                 style={{ transitionDelay: `${idx * 80}ms` }}
               >
-                <div className="mb-5 inline-flex h-14 w-14 items-center justify-center rounded-xl bg-gradient-to-br from-[#0F7A6E] to-[#0a5d54] text-white shadow-lg shadow-teal-900/50 transition-transform group-hover:scale-110">
+                {/* Hover glow */}
+                <div className="pointer-events-none absolute inset-0 rounded-2xl bg-gradient-to-br from-[#0F7A6E]/0 to-[#0F7A6E]/0 opacity-0 transition-opacity group-hover:opacity-100 group-hover:from-[#0F7A6E]/10 group-hover:to-transparent" />
+
+                <div className="mb-5 inline-flex h-14 w-14 items-center justify-center rounded-xl bg-gradient-to-br from-[#0F7A6E] to-[#0a5d54] text-white shadow-lg shadow-teal-900/50 transition-transform group-hover:scale-110 group-hover:rotate-3">
                   <Icon className="h-7 w-7" />
                 </div>
                 <h3 className="font-heading text-lg font-bold text-white">
@@ -91,18 +103,18 @@ export function PinoWhyChoose() {
         </div>
 
         {/* Stats bar */}
-        <div className="reveal mt-16 grid grid-cols-2 gap-8 rounded-2xl border border-white/10 bg-white/5 p-8 backdrop-blur-sm lg:grid-cols-4">
+        <div className="reveal mt-16 grid grid-cols-2 gap-8 rounded-2xl border border-white/10 bg-gradient-to-r from-white/5 to-white/[0.02] p-8 backdrop-blur-sm lg:grid-cols-4">
           {[
-            { value: "50+", label: "Facilities Served" },
-            { value: "1000+", label: "Devices Repaired" },
-            { value: "24/7", label: "Emergency Support" },
-            { value: "100%", label: "Genuine Parts" },
-          ].map((stat) => (
+            { value: "5+", label: "Years of Experience" },
+            { value: "100+", label: "Equipment Parts Serviced" },
+            { value: "50+", label: "Healthcare Facilities" },
+            { value: "100%", label: "Genuine Parts Used" },
+          ].map((stat, idx) => (
             <div key={stat.label} className="text-center">
               <p className="font-heading text-3xl font-extrabold text-[#F59E0B] lg:text-4xl">
                 {stat.value}
               </p>
-              <p className="mt-1 text-sm text-slate-400">{stat.label}</p>
+              <p className="mt-1 text-xs text-slate-400 sm:text-sm">{stat.label}</p>
             </div>
           ))}
         </div>

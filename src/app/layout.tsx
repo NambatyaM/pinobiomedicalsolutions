@@ -35,8 +35,8 @@ export const metadata: Metadata = {
   creator: "PINO Biomedical Solutions",
   publisher: "PINO Biomedical Solutions",
   icons: {
-    icon: "/logo.svg",
-    apple: "/logo.svg",
+    icon: "/logo-icon.png",
+    apple: "/logo-icon.png",
   },
   openGraph: {
     title: "PINO Biomedical Solutions | Biomedical Equipment Repair & Maintenance",
@@ -46,9 +46,9 @@ export const metadata: Metadata = {
     siteName: "PINO Biomedical Solutions",
     images: [
       {
-        url: "/logo.svg",
-        width: 200,
-        height: 200,
+        url: "/logo-cropped.png",
+        width: 400,
+        height: 400,
         alt: "PINO Biomedical Solutions Logo",
       },
     ],
@@ -60,7 +60,7 @@ export const metadata: Metadata = {
     title: "PINO Biomedical Solutions | Biomedical Equipment Repair & Maintenance",
     description:
       "Comprehensive equipment services for healthcare facilities in Entebbe, Uganda.",
-    images: ["/logo.svg"],
+    images: ["/logo-cropped.png"],
   },
   robots: {
     index: true,

@@ -1,42 +1,70 @@
 "use client";
 
-import { CheckCircle2, Award, MapPin } from "lucide-react";
+import { CheckCircle2, Award, MapPin, Users, Wrench } from "lucide-react";
 
 export function PinoAbout() {
   return (
-    <section id="about" className="bg-[#F8FAFC] py-24 lg:py-32">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <section id="about" className="relative overflow-hidden bg-[#F8FAFC] py-24 lg:py-32">
+      {/* Decorative background elements */}
+      <div className="pointer-events-none absolute -left-20 top-20 h-72 w-72 rounded-full bg-[#0F7A6E]/5 blur-3xl" />
+      <div className="pointer-events-none absolute -right-20 bottom-20 h-80 w-80 rounded-full bg-[#F59E0B]/5 blur-3xl" />
+
+      <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
           {/* Text column */}
           <div className="reveal-left">
-            <span className="inline-block rounded-full bg-[#0F7A6E]/10 px-4 py-1.5 text-sm font-semibold uppercase tracking-wider text-[#0F7A6E]">
+            <span className="inline-flex items-center gap-2 rounded-full bg-[#0F7A6E]/10 px-4 py-1.5 text-sm font-semibold uppercase tracking-wider text-[#0F7A6E]">
+              <span className="h-1.5 w-1.5 rounded-full bg-[#0F7A6E]" />
               About Us
             </span>
-            <h2 className="mt-4 font-heading text-3xl font-extrabold text-[#0F172A] sm:text-4xl lg:text-5xl">
-              Keeping Healthcare Equipment Reliable &amp; Safe
+            <h2 className="mt-4 font-heading text-3xl font-extrabold leading-tight text-[#0F172A] sm:text-4xl lg:text-5xl">
+              A Dedicated Small Team Committed to Healthcare Equipment Reliability
             </h2>
             <p className="mt-6 text-lg leading-relaxed text-slate-600">
-              PINO Biomedical Solutions is a trusted biomedical equipment
-              service provider based in Kitala, Entebbe, Uganda. Our mission is
-              to ensure that every piece of medical equipment in healthcare
-              facilities across East Africa operates at peak reliability and
-              safety, because we understand that functioning equipment directly
-              impacts patient care and outcomes.
+              PINO Biomedical Solutions is a focused, close-knit team of
+              biomedical technicians based in Kitala, Entebbe, Uganda. With{" "}
+              <span className="font-semibold text-[#0F7A6E]">
+                5 years of hands-on experience
+              </span>{" "}
+              in the field, we have successfully serviced over{" "}
+              <span className="font-semibold text-[#0F7A6E]">100 equipment parts</span>{" "}
+              across hospitals, clinics, and healthcare programs in the region.
             </p>
             <p className="mt-4 text-base leading-relaxed text-slate-600">
-              We serve hospitals, clinics, diagnostic centers, and healthcare
-              programs with a full spectrum of services ranging from emergency
-              repairs and preventive maintenance to equipment sales, professional
-              installation, and technical training. Our approach combines
-              certified technical expertise with genuine parts, rigorous testing,
-              and a deep commitment to supporting the healthcare infrastructure
-              of our region.
+              Being a small team is our advantage. Every project receives
+              personal attention from experienced technicians who take ownership
+              of the work. We understand that functioning equipment directly
+              impacts patient care, which is why we treat every repair,
+              installation, and maintenance visit with the same level of
+              precision and dedication.
             </p>
+
+            {/* Stats cards */}
+            <div className="mt-8 grid grid-cols-3 gap-4">
+              {[
+                { icon: Award, value: "5+", label: "Years Experience" },
+                { icon: Wrench, value: "100+", label: "Parts Serviced" },
+                { icon: Users, value: "Small", label: "Dedicated Team" },
+              ].map(({ icon: Icon, value, label }) => (
+                <div
+                  key={label}
+                  className="rounded-2xl border border-slate-200 bg-white p-4 text-center shadow-sm transition-all hover:shadow-md"
+                >
+                  <div className="mx-auto mb-2 flex h-10 w-10 items-center justify-center rounded-full bg-[#0F7A6E]/10">
+                    <Icon className="h-5 w-5 text-[#0F7A6E]" />
+                  </div>
+                  <p className="font-heading text-2xl font-extrabold text-[#0F172A]">
+                    {value}
+                  </p>
+                  <p className="text-xs text-slate-500">{label}</p>
+                </div>
+              ))}
+            </div>
 
             {/* Lead technician card */}
             <div className="mt-8 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
               <div className="flex items-start gap-4">
-                <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[#0F7A6E] to-[#0a5d54] text-white">
+                <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[#0F7A6E] to-[#0a5d54] text-white shadow-lg shadow-teal-600/30">
                   <Award className="h-7 w-7" />
                 </div>
                 <div>
@@ -47,10 +75,11 @@ export function PinoAbout() {
                     Lead Biomedical Technician
                   </p>
                   <p className="mt-2 text-sm leading-relaxed text-slate-600">
-                    With extensive hands-on experience servicing critical medical
-                    equipment across Ugandan healthcare facilities, Chrispine
-                    leads our technical team with a commitment to precision,
-                    safety, and continuous learning in biomedical engineering.
+                    Chrispine leads our team with extensive hands-on experience
+                    servicing critical medical equipment across Ugandan
+                    healthcare facilities. His commitment to precision, safety,
+                    and continuous learning drives our service quality every
+                    single day.
                   </p>
                 </div>
               </div>
@@ -86,26 +115,37 @@ export function PinoAbout() {
                 className="h-full w-full object-cover"
                 loading="lazy"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0F172A]/30 to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#0F172A]/40 via-transparent to-transparent" />
             </div>
 
-            {/* Floating badge */}
+            {/* Floating experience badge */}
             <div className="absolute -bottom-6 -left-6 hidden rounded-2xl bg-white p-6 shadow-xl sm:block">
               <div className="flex items-center gap-4">
-                <div className="flex h-12 w-12 items-center justify-center rounded-full bg-[#F59E0B]/10">
-                  <Award className="h-6 w-6 text-[#F59E0B]" />
+                <div className="flex h-12 w-12 items-center justify-center rounded-full bg-gradient-to-br from-[#F59E0B] to-amber-600 text-white shadow-lg">
+                  <Award className="h-6 w-6" />
                 </div>
                 <div>
                   <p className="font-heading text-2xl font-extrabold text-[#0F172A]">
-                    10+ Years
+                    5+ Years
                   </p>
                   <p className="text-xs text-slate-500">Field Experience</p>
                 </div>
               </div>
             </div>
 
-            {/* Decorative element */}
-            <div className="absolute -right-4 -top-4 h-24 w-24 rounded-full border-4 border-[#0F7A6E]/20" />
+            {/* Floating parts badge */}
+            <div className="absolute -top-4 -right-4 hidden rounded-2xl bg-gradient-to-br from-[#0F7A6E] to-[#0a5d54] p-5 text-white shadow-xl sm:block">
+              <div className="flex items-center gap-3">
+                <Wrench className="h-8 w-8 text-[#F59E0B]" />
+                <div>
+                  <p className="font-heading text-2xl font-extrabold">100+</p>
+                  <p className="text-xs text-white/80">Parts Serviced</p>
+                </div>
+              </div>
+            </div>
+
+            {/* Decorative ring */}
+            <div className="absolute -right-8 -bottom-8 h-32 w-32 rounded-full border-4 border-[#0F7A6E]/20" />
           </div>
         </div>
       </div>

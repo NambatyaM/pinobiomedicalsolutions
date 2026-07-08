@@ -37,9 +37,8 @@ export function PinoFooter() {
               </p>
             </div>
             <p className="text-sm leading-relaxed text-slate-400">
-              Professional biomedical equipment repair, maintenance, and advisory
-              services serving healthcare facilities across Uganda and East
-              Africa.
+              A dedicated small team with 5 years of experience and 100+
+              equipment parts serviced across Uganda and East Africa.
             </p>
             {/* Social icons */}
             <div className="mt-6 flex gap-3">
