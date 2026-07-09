@@ -117,16 +117,16 @@ export function PinoFooter() {
                 <Phone className="mt-0.5 h-5 w-5 shrink-0 text-[#0d9488]" />
                 <div className="flex flex-col">
                   <a
-                    href="tel:+256761300281"
+                    href="tel:+256741308281"
                     className="text-sm text-slate-400 transition-colors hover:text-[#0d9488]"
                   >
-                    +256 761 300281
+                    +256 741 308 281
                   </a>
                   <a
-                    href="tel:+256767729102"
+                    href="tel:+256767721902"
                     className="text-sm text-slate-400 transition-colors hover:text-[#0d9488]"
                   >
-                    +256 767 729102
+                    +256 767 721 902
                   </a>
                 </div>
               </li>

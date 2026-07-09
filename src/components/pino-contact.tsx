@@ -49,10 +49,10 @@ ${formData.message}`;
     {
       icon: Phone,
       label: "Phone",
-      value: "+256 761 300281",
-      href: "tel:+256761300281",
-      sub: "+256 767 729102",
-      subHref: "tel:+256767729102",
+      value: "+256 741 308 281",
+      href: "tel:+256741308281",
+      sub: "+256 767 721 902",
+      subHref: "tel:+256767721902",
     },
     {
       icon: Mail,

@@ -216,3 +216,23 @@ Stage Summary:
 - Dedicated /gallery page created with category filtering, lightbox modal, and per-item WhatsApp inquiry
 - Navbar and footer updated with correct cross-page navigation
 - All WhatsApp integration maintained (+256 741308281)
+
+---
+Task ID: 6
+Agent: Main Agent (Super Z)
+Task: Correct phone numbers to +256 741308281 and +256 767721902, prepare for people image replacement, delete uploaded source images.
+
+Work Log:
+- Updated phone numbers across 3 files (pino-hero.tsx, pino-contact.tsx, pino-footer.tsx):
+  - Primary phone: +256 761 300281 → +256 741 308 281 (tel:+256741308281)
+  - Secondary phone: +256 767 729102 → +256 767 721 902 (tel:+256767721902)
+  - WhatsApp number unchanged: +256 741308281 (already correct)
+- Deleted all 12 uploaded source images from /home/z/my-project/upload/ (10 equipment WhatsApp images + 2 pino logo images)
+- Verified website assets preserved: 10 equipment images in /public/equipment/, logo files in /public/, 7 AI people images in /public/images/
+- Ran ESLint — passed with no errors
+- Verified with agent-browser: old phone numbers gone, new phone numbers present, all tel: links correct
+
+Stage Summary:
+- Phone numbers corrected throughout the site to +256 741 308 281 and +256 767 721 902
+- Upload folder cleaned (source images deleted), all website copies intact
+- Awaiting user to provide real photos of people working to replace the 7 AI-generated images in /public/images/

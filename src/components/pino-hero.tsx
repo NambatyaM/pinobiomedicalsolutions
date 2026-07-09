@@ -106,11 +106,11 @@ export function PinoHero() {
               <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1" />
             </a>
             <a
-              href="tel:+256761300281"
+              href="tel:+256741308281"
               className="inline-flex w-full items-center justify-center gap-2 rounded-full border-2 border-white/30 bg-white/10 px-8 py-4 text-base font-bold text-white backdrop-blur-xl transition-all hover:bg-white/20 hover:border-white/50 sm:w-auto"
             >
               <Phone className="h-5 w-5" />
-              Call +256 761 300281
+              Call +256 741 308 281
             </a>
           </div>
 
