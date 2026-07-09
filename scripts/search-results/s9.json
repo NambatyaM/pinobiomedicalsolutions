@@ -1,0 +1,36 @@
+{
+  "success": true,
+  "query": "autoclave sterilizer medical laboratory",
+  "count": 4,
+  "ranked": false,
+  "results": [
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/c5b528e426ed.jpg",
+      "caption": "",
+      "source": "Amazon.com",
+      "original_width": "1000px",
+      "original_height": "906px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/43f87bc0519f.jpg",
+      "caption": "",
+      "source": "eBay",
+      "original_width": "1200px",
+      "original_height": "1200px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/6efca73113d4.jpg",
+      "caption": "",
+      "source": "RAYPA",
+      "original_width": "1200px",
+      "original_height": "1200px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/f6964ce9ada6.jpg",
+      "caption": "",
+      "source": "CLEAN Excellence",
+      "original_width": "1500px",
+      "original_height": "1500px"
+    }
+  ]
+}

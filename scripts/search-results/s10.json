@@ -1,0 +1,36 @@
+{
+  "success": true,
+  "query": "pulse oximeter fingertip medical device",
+  "count": 4,
+  "ranked": false,
+  "results": [
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/fd21dd3468e0.jpg",
+      "caption": "",
+      "source": "Amazon.com",
+      "original_width": "1600px",
+      "original_height": "1600px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/41cb8078f4d7.jpg",
+      "caption": "",
+      "source": "Amazon.com",
+      "original_width": "937px",
+      "original_height": "1000px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/e7f308e6edc6.jpg",
+      "caption": "",
+      "source": "Yale Medicine",
+      "original_width": "1500px",
+      "original_height": "1500px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/417c59897610.jpg",
+      "caption": "",
+      "source": "Medical News Today",
+      "original_width": "1100px",
+      "original_height": "734px"
+    }
+  ]
+}

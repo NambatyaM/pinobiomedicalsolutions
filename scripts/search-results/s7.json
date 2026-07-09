@@ -1,0 +1,36 @@
+{
+  "success": true,
+  "query": "hospital bed electric adjustable patient",
+  "count": 4,
+  "ranked": false,
+  "results": [
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/c4a2557d3820.jpg",
+      "caption": "",
+      "source": "SupreGear",
+      "original_width": "1600px",
+      "original_height": "1600px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/f9739ed5ca31.jpg",
+      "caption": "",
+      "source": "ProHeal",
+      "original_width": "1024px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/59cb36466905.jpg",
+      "caption": "",
+      "source": "MedShop Direct",
+      "original_width": "1500px",
+      "original_height": "1500px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/d17919b1bd64.jpg",
+      "caption": "",
+      "source": "All Star Medical",
+      "original_width": "1280px",
+      "original_height": "1011px"
+    }
+  ]
+}

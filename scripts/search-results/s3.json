@@ -1,0 +1,36 @@
+{
+  "success": true,
+  "query": "oxygen concentrator medical device",
+  "count": 4,
+  "ranked": false,
+  "results": [
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/b70d2c61ae82.jpg",
+      "caption": "",
+      "source": "Regino Medicals Limited",
+      "original_width": "1114px",
+      "original_height": "1500px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/e2db057b6ffb.png",
+      "caption": "",
+      "source": "HKSeniorMall.com",
+      "original_width": "1000px",
+      "original_height": "1000px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/4d03d8df20cd.png",
+      "caption": "",
+      "source": "Medical Center Trading Corp",
+      "original_width": "1500px",
+      "original_height": "1500px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/b6b38bef7822.jpg",
+      "caption": "",
+      "source": "Alamy",
+      "original_width": "1300px",
+      "original_height": "956px"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "success": true,
+  "query": "patient monitor medical equipment hospital",
+  "count": 4,
+  "ranked": false,
+  "results": [
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/69a783d01e74.jpg",
+      "caption": "",
+      "source": "Intertek",
+      "original_width": "2000px",
+      "original_height": "1125px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/7c259ebc0040.jpg",
+      "caption": "",
+      "source": "Shandong Grand Medical Equipment Co., Ltd.",
+      "original_width": "960px",
+      "original_height": "960px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/3c0c3b8125c1.jpg",
+      "caption": "",
+      "source": "Shandong Grand Medical Equipment Co., Ltd.",
+      "original_width": "900px",
+      "original_height": "900px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/555b38ec2519.jpg",
+      "caption": "",
+      "source": "Medical Equipment Dynamics",
+      "original_width": "1568px",
+      "original_height": "882px"
+    }
+  ]
+}

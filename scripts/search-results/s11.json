@@ -1,0 +1,36 @@
+{
+  "success": true,
+  "query": "nebulizer compressor medical breathing",
+  "count": 4,
+  "ranked": false,
+  "results": [
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/6ae50171d7c1.jpg",
+      "caption": "",
+      "source": "BodyMed",
+      "original_width": "1000px",
+      "original_height": "1000px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/42e370ce1a5c.png",
+      "caption": "",
+      "source": "Rehab Store",
+      "original_width": "1000px",
+      "original_height": "1000px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/9ce413caf5a5.jpg",
+      "caption": "",
+      "source": "Save Rite Medical",
+      "original_width": "891px",
+      "original_height": "891px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/95d04d3aca0e.jpg",
+      "caption": "",
+      "source": "OMRON Healthcare",
+      "original_width": "1600px",
+      "original_height": "1600px"
+    }
+  ]
+}

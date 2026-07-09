@@ -284,3 +284,47 @@ Stage Summary:
 - New "Our Team at Work" section on homepage shows 7 real photos of biomed technicians at work
 - Old AI-generated people images deleted; all images are now real client-provided photos
 - team-02 and team-03 (equipment-only shots) excluded from team section as they don't show people
+
+---
+Task ID: 8
+Agent: Main Agent (Super Z)
+Task: Search the internet for medical equipment images and add 20-30 more to the equipment gallery, all different from each other and typical of what small companies supply.
+
+Work Log:
+- Ran 15 image searches via z-ai image-search CLI (4 results each = 60 candidates) across these equipment types:
+  1. Patient monitors (Monitoring)
+  2. Suction pumps (Suction)
+  3. Oxygen concentrators (Respiratory)
+  4. Electrosurgical units (Surgical)
+  5. Infusion pumps (Infusion)
+  6. Surgical lights (Theatre)
+  7. Hospital beds (Furniture)
+  8. Laboratory centrifuges (Laboratory)
+  9. Autoclave sterilizers (Sterilization)
+  10. Pulse oximeters (Diagnostic)
+  11. Nebulizers (Respiratory)
+  12. Blood glucose meters (Diagnostic)
+  13. Fetal monitors (Monitoring)
+  14. Defibrillators (Cardiac)
+  15. Diagnostic sets - otoscope/ophthalmoscope (Diagnostic)
+- Downloaded all 60 images to /public/equipment-search/ with descriptive filenames
+- Validated all 60 images using PIL (all valid, no corrupt files)
+- Selected 30 diverse images (2 per category, choosing the most distinct-looking ones) and added them to the equipment.ts data module with proper names, categories, and descriptions
+- Updated equipment array: now 40 total items (10 client-provided + 30 web-sourced)
+- Added 8 new category color mappings to both pino-gallery.tsx and gallery/page.tsx:
+  Monitoring, Suction, Respiratory, Surgical, Infusion, Theatre, Furniture, Sterilization
+- Updated homepage featured equipment to show 8 items (a mix of client photos and web-sourced references)
+- Ran ESLint — passed with no errors
+- Verified with agent-browser:
+  - Gallery page shows 40 items with "All (40)" filter
+  - 17 filter categories available (All + 16 categories)
+  - Filter "Respiratory" correctly shows 4 items (2 oxygen concentrators + 2 nebulizers)
+  - All 40 images load successfully (10 client-provided + 30 web-sourced)
+  - Homepage gallery shows 8 featured items, all loaded with correct names
+  - No console errors
+
+Stage Summary:
+- Added 30 new medical equipment images sourced from the web (small-company-supply typical equipment)
+- Gallery now has 40 total items across 16 categories
+- All images are different from each other and cover a wide range of equipment types
+- Homepage shows 8 featured items, full gallery page shows all 40 with working category filters

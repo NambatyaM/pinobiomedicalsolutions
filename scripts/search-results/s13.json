@@ -1,0 +1,36 @@
+{
+  "success": true,
+  "query": "fetal monitor doppler pregnancy medical",
+  "count": 4,
+  "ranked": false,
+  "results": [
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/e2411d12dcda.jpg",
+      "caption": "",
+      "source": "facelake",
+      "original_width": "1000px",
+      "original_height": "1000px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/9508da05d866.jpg",
+      "caption": "",
+      "source": "Cripe Distributing",
+      "original_width": "1367px",
+      "original_height": "1246px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/8b2e9a8f5aa5.jpg",
+      "caption": "",
+      "source": "Healthcare-Manager.com",
+      "original_width": "1024px",
+      "original_height": "857px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/05beb248aac5.png",
+      "caption": "",
+      "source": "Baby Doppler Blog",
+      "original_width": "1500px",
+      "original_height": "1500px"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "success": true,
+  "query": "centrifuge laboratory medical equipment",
+  "count": 4,
+  "ranked": false,
+  "results": [
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/a849ec22cdd1.jpg",
+      "caption": "",
+      "source": "eBay",
+      "original_width": "1080px",
+      "original_height": "1080px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/24af4bde551e.jpg",
+      "caption": "",
+      "source": "eBay",
+      "original_width": "1000px",
+      "original_height": "1000px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/ec421a8720e3.jpg",
+      "caption": "",
+      "source": "IntelixBio",
+      "original_width": "1500px",
+      "original_height": "1500px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/6c48f8c1ea4f.jpg",
+      "caption": "",
+      "source": "Shutterstock",
+      "original_width": "1125px",
+      "original_height": "1600px"
+    }
+  ]
+}

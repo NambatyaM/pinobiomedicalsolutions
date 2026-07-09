@@ -1,0 +1,36 @@
+{
+  "success": true,
+  "query": "otoscope ophthalmoscope diagnostic set",
+  "count": 4,
+  "ranked": false,
+  "results": [
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/6366229f80f1.png",
+      "caption": "",
+      "source": "eBay",
+      "original_width": "900px",
+      "original_height": "1200px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/37dbfed58ec3.jpg",
+      "caption": "",
+      "source": "CardiacDirect",
+      "original_width": "1200px",
+      "original_height": "1200px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/1f867c3275e8.jpg",
+      "caption": "",
+      "source": "Jalal Surgical",
+      "original_width": "1000px",
+      "original_height": "1000px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/4020c8e69108.jpg",
+      "caption": "",
+      "source": "HSA Store",
+      "original_width": "900px",
+      "original_height": "900px"
+    }
+  ]
+}

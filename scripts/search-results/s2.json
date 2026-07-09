@@ -1,0 +1,36 @@
+{
+  "success": true,
+  "query": "suction pump medical portable unit",
+  "count": 4,
+  "ranked": false,
+  "results": [
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/cb82fee0feae.jpg",
+      "caption": "",
+      "source": "National Medical Equipment",
+      "original_width": "976px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/e33fdd421f04.jpg",
+      "caption": "",
+      "source": "Dentalsalemall",
+      "original_width": "1000px",
+      "original_height": "1000px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/e1936b0beea1.webp",
+      "caption": "",
+      "source": "WestPrime Healthcare",
+      "original_width": "1160px",
+      "original_height": "1117px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/bff584e29067.jpg",
+      "caption": "",
+      "source": "Perlong Medical Equipment Co., Ltd.",
+      "original_width": "1000px",
+      "original_height": "1000px"
+    }
+  ]
+}

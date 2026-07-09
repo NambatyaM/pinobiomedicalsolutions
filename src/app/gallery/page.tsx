@@ -21,6 +21,14 @@ const categoryColors: Record<string, string> = {
   Examination: "bg-[#0F7A6E] text-white",
   Accessories: "bg-slate-600 text-white",
   "Hospital Furniture": "bg-[#0d9488] text-white",
+  Monitoring: "bg-teal-600 text-white",
+  Suction: "bg-cyan-700 text-white",
+  Respiratory: "bg-sky-700 text-white",
+  Surgical: "bg-amber-700 text-white",
+  Infusion: "bg-indigo-700 text-white",
+  Theatre: "bg-slate-800 text-white",
+  Furniture: "bg-emerald-700 text-white",
+  Sterilization: "bg-rose-700 text-white",
 };
 
 const inquireUrl = buildWhatsAppLink(

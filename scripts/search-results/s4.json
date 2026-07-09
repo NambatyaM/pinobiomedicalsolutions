@@ -1,0 +1,36 @@
+{
+  "success": true,
+  "query": "electrosurgical unit diathermy machine",
+  "count": 4,
+  "ranked": false,
+  "results": [
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/d196f9ea4597.jpg",
+      "caption": "",
+      "source": "Cn-Meditech",
+      "original_width": "1000px",
+      "original_height": "1000px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/d6ad9b4c953d.jpg",
+      "caption": "",
+      "source": "Anhui Liaison Medical Equipment Co., Ltd.",
+      "original_width": "2152px",
+      "original_height": "2152px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/b10bfded79bf.jpg",
+      "caption": "",
+      "source": "Healicom",
+      "original_width": "1060px",
+      "original_height": "1060px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/0d3a4b23e94d.jpg",
+      "caption": "",
+      "source": "YouTube",
+      "original_width": "1280px",
+      "original_height": "720px"
+    }
+  ]
+}

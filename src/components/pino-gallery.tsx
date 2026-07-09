@@ -4,8 +4,17 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { equipment } from "@/lib/equipment";
 
-// Show 6 featured equipment items on the homepage
-const featuredEquipment = equipment.slice(0, 6);
+// Show 8 featured equipment items on the homepage — a mix of client photos and web-sourced references
+const featuredEquipment = [
+  equipment[0],  // Wrist BP Monitor
+  equipment[6],  // Mindray Portable Ultrasound
+  equipment[10], // Multi-Parameter Patient Monitor
+  equipment[14], // Oxygen Concentrator
+  equipment[18], // Infusion Pump
+  equipment[22], // Electric Hospital Bed
+  equipment[26], // Autoclave Sterilizer
+  equipment[30], // Fingertip Pulse Oximeter
+];
 
 const categoryColors: Record<string, string> = {
   Diagnostic: "bg-[#0F7A6E] text-white",
@@ -17,6 +26,14 @@ const categoryColors: Record<string, string> = {
   Examination: "bg-[#0F7A6E] text-white",
   Accessories: "bg-slate-600 text-white",
   "Hospital Furniture": "bg-[#0d9488] text-white",
+  Monitoring: "bg-teal-600 text-white",
+  Suction: "bg-cyan-700 text-white",
+  Respiratory: "bg-sky-700 text-white",
+  Surgical: "bg-amber-700 text-white",
+  Infusion: "bg-indigo-700 text-white",
+  Theatre: "bg-slate-800 text-white",
+  Furniture: "bg-emerald-700 text-white",
+  Sterilization: "bg-rose-700 text-white",
 };
 
 export function PinoGallery() {

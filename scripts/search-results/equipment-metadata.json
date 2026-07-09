@@ -1,0 +1,422 @@
+[
+  {
+    "filename": "eq-01-patient-monitor.jpg",
+    "name": "Patient Monitor",
+    "category": "Monitoring",
+    "src": "/equipment-search/eq-01-patient-monitor.jpg",
+    "size": 132980
+  },
+  {
+    "filename": "eq-02-patient-monitor.jpg",
+    "name": "Patient Monitor",
+    "category": "Monitoring",
+    "src": "/equipment-search/eq-02-patient-monitor.jpg",
+    "size": 126130
+  },
+  {
+    "filename": "eq-03-patient-monitor.jpg",
+    "name": "Patient Monitor",
+    "category": "Monitoring",
+    "src": "/equipment-search/eq-03-patient-monitor.jpg",
+    "size": 92406
+  },
+  {
+    "filename": "eq-04-patient-monitor.jpg",
+    "name": "Patient Monitor",
+    "category": "Monitoring",
+    "src": "/equipment-search/eq-04-patient-monitor.jpg",
+    "size": 145605
+  },
+  {
+    "filename": "eq-05-suction-pump.jpg",
+    "name": "Suction Pump",
+    "category": "Suction",
+    "src": "/equipment-search/eq-05-suction-pump.jpg",
+    "size": 88780
+  },
+  {
+    "filename": "eq-06-suction-pump.jpg",
+    "name": "Suction Pump",
+    "category": "Suction",
+    "src": "/equipment-search/eq-06-suction-pump.jpg",
+    "size": 53064
+  },
+  {
+    "filename": "eq-07-suction-pump.webp",
+    "name": "Suction Pump",
+    "category": "Suction",
+    "src": "/equipment-search/eq-07-suction-pump.webp",
+    "size": 82965
+  },
+  {
+    "filename": "eq-08-suction-pump.jpg",
+    "name": "Suction Pump",
+    "category": "Suction",
+    "src": "/equipment-search/eq-08-suction-pump.jpg",
+    "size": 117588
+  },
+  {
+    "filename": "eq-09-oxygen-concentrator.jpg",
+    "name": "Oxygen Concentrator",
+    "category": "Respiratory",
+    "src": "/equipment-search/eq-09-oxygen-concentrator.jpg",
+    "size": 92302
+  },
+  {
+    "filename": "eq-10-oxygen-concentrator.png",
+    "name": "Oxygen Concentrator",
+    "category": "Respiratory",
+    "src": "/equipment-search/eq-10-oxygen-concentrator.png",
+    "size": 503414
+  },
+  {
+    "filename": "eq-11-oxygen-concentrator.png",
+    "name": "Oxygen Concentrator",
+    "category": "Respiratory",
+    "src": "/equipment-search/eq-11-oxygen-concentrator.png",
+    "size": 1041936
+  },
+  {
+    "filename": "eq-12-oxygen-concentrator.jpg",
+    "name": "Oxygen Concentrator",
+    "category": "Respiratory",
+    "src": "/equipment-search/eq-12-oxygen-concentrator.jpg",
+    "size": 105938
+  },
+  {
+    "filename": "eq-13-electrosurgical-unit.jpg",
+    "name": "Electrosurgical Unit",
+    "category": "Surgical",
+    "src": "/equipment-search/eq-13-electrosurgical-unit.jpg",
+    "size": 53740
+  },
+  {
+    "filename": "eq-14-electrosurgical-unit.jpg",
+    "name": "Electrosurgical Unit",
+    "category": "Surgical",
+    "src": "/equipment-search/eq-14-electrosurgical-unit.jpg",
+    "size": 215660
+  },
+  {
+    "filename": "eq-15-electrosurgical-unit.jpg",
+    "name": "Electrosurgical Unit",
+    "category": "Surgical",
+    "src": "/equipment-search/eq-15-electrosurgical-unit.jpg",
+    "size": 252958
+  },
+  {
+    "filename": "eq-16-electrosurgical-unit.jpg",
+    "name": "Electrosurgical Unit",
+    "category": "Surgical",
+    "src": "/equipment-search/eq-16-electrosurgical-unit.jpg",
+    "size": 228427
+  },
+  {
+    "filename": "eq-17-infusion-pump.png",
+    "name": "Infusion Pump",
+    "category": "Infusion",
+    "src": "/equipment-search/eq-17-infusion-pump.png",
+    "size": 1298837
+  },
+  {
+    "filename": "eq-18-infusion-pump.jpg",
+    "name": "Infusion Pump",
+    "category": "Infusion",
+    "src": "/equipment-search/eq-18-infusion-pump.jpg",
+    "size": 134977
+  },
+  {
+    "filename": "eq-19-infusion-pump.jpg",
+    "name": "Infusion Pump",
+    "category": "Infusion",
+    "src": "/equipment-search/eq-19-infusion-pump.jpg",
+    "size": 208833
+  },
+  {
+    "filename": "eq-20-infusion-pump.jpg",
+    "name": "Infusion Pump",
+    "category": "Infusion",
+    "src": "/equipment-search/eq-20-infusion-pump.jpg",
+    "size": 223682
+  },
+  {
+    "filename": "eq-21-surgical-light.png",
+    "name": "Surgical Light",
+    "category": "Theatre",
+    "src": "/equipment-search/eq-21-surgical-light.png",
+    "size": 989290
+  },
+  {
+    "filename": "eq-22-surgical-light.jpg",
+    "name": "Surgical Light",
+    "category": "Theatre",
+    "src": "/equipment-search/eq-22-surgical-light.jpg",
+    "size": 208617
+  },
+  {
+    "filename": "eq-23-surgical-light.jpg",
+    "name": "Surgical Light",
+    "category": "Theatre",
+    "src": "/equipment-search/eq-23-surgical-light.jpg",
+    "size": 188525
+  },
+  {
+    "filename": "eq-24-surgical-light.jpg",
+    "name": "Surgical Light",
+    "category": "Theatre",
+    "src": "/equipment-search/eq-24-surgical-light.jpg",
+    "size": 186665
+  },
+  {
+    "filename": "eq-25-hospital-bed.jpg",
+    "name": "Hospital Bed",
+    "category": "Furniture",
+    "src": "/equipment-search/eq-25-hospital-bed.jpg",
+    "size": 183762
+  },
+  {
+    "filename": "eq-26-hospital-bed.jpg",
+    "name": "Hospital Bed",
+    "category": "Furniture",
+    "src": "/equipment-search/eq-26-hospital-bed.jpg",
+    "size": 67819
+  },
+  {
+    "filename": "eq-27-hospital-bed.jpg",
+    "name": "Hospital Bed",
+    "category": "Furniture",
+    "src": "/equipment-search/eq-27-hospital-bed.jpg",
+    "size": 163929
+  },
+  {
+    "filename": "eq-28-hospital-bed.jpg",
+    "name": "Hospital Bed",
+    "category": "Furniture",
+    "src": "/equipment-search/eq-28-hospital-bed.jpg",
+    "size": 97075
+  },
+  {
+    "filename": "eq-29-laboratory-centrifuge.jpg",
+    "name": "Laboratory Centrifuge",
+    "category": "Laboratory",
+    "src": "/equipment-search/eq-29-laboratory-centrifuge.jpg",
+    "size": 67622
+  },
+  {
+    "filename": "eq-30-laboratory-centrifuge.jpg",
+    "name": "Laboratory Centrifuge",
+    "category": "Laboratory",
+    "src": "/equipment-search/eq-30-laboratory-centrifuge.jpg",
+    "size": 189554
+  },
+  {
+    "filename": "eq-31-laboratory-centrifuge.jpg",
+    "name": "Laboratory Centrifuge",
+    "category": "Laboratory",
+    "src": "/equipment-search/eq-31-laboratory-centrifuge.jpg",
+    "size": 83150
+  },
+  {
+    "filename": "eq-32-laboratory-centrifuge.jpg",
+    "name": "Laboratory Centrifuge",
+    "category": "Laboratory",
+    "src": "/equipment-search/eq-32-laboratory-centrifuge.jpg",
+    "size": 189466
+  },
+  {
+    "filename": "eq-33-autoclave-sterilizer.jpg",
+    "name": "Autoclave Sterilizer",
+    "category": "Sterilization",
+    "src": "/equipment-search/eq-33-autoclave-sterilizer.jpg",
+    "size": 54986
+  },
+  {
+    "filename": "eq-34-autoclave-sterilizer.jpg",
+    "name": "Autoclave Sterilizer",
+    "category": "Sterilization",
+    "src": "/equipment-search/eq-34-autoclave-sterilizer.jpg",
+    "size": 221757
+  },
+  {
+    "filename": "eq-35-autoclave-sterilizer.jpg",
+    "name": "Autoclave Sterilizer",
+    "category": "Sterilization",
+    "src": "/equipment-search/eq-35-autoclave-sterilizer.jpg",
+    "size": 97047
+  },
+  {
+    "filename": "eq-36-autoclave-sterilizer.jpg",
+    "name": "Autoclave Sterilizer",
+    "category": "Sterilization",
+    "src": "/equipment-search/eq-36-autoclave-sterilizer.jpg",
+    "size": 85046
+  },
+  {
+    "filename": "eq-37-pulse-oximeter.jpg",
+    "name": "Pulse Oximeter",
+    "category": "Diagnostic",
+    "src": "/equipment-search/eq-37-pulse-oximeter.jpg",
+    "size": 61775
+  },
+  {
+    "filename": "eq-38-pulse-oximeter.jpg",
+    "name": "Pulse Oximeter",
+    "category": "Diagnostic",
+    "src": "/equipment-search/eq-38-pulse-oximeter.jpg",
+    "size": 76432
+  },
+  {
+    "filename": "eq-39-pulse-oximeter.jpg",
+    "name": "Pulse Oximeter",
+    "category": "Diagnostic",
+    "src": "/equipment-search/eq-39-pulse-oximeter.jpg",
+    "size": 79094
+  },
+  {
+    "filename": "eq-40-pulse-oximeter.jpg",
+    "name": "Pulse Oximeter",
+    "category": "Diagnostic",
+    "src": "/equipment-search/eq-40-pulse-oximeter.jpg",
+    "size": 35777
+  },
+  {
+    "filename": "eq-41-nebulizer.jpg",
+    "name": "Nebulizer",
+    "category": "Respiratory",
+    "src": "/equipment-search/eq-41-nebulizer.jpg",
+    "size": 49069
+  },
+  {
+    "filename": "eq-42-nebulizer.png",
+    "name": "Nebulizer",
+    "category": "Respiratory",
+    "src": "/equipment-search/eq-42-nebulizer.png",
+    "size": 52506
+  },
+  {
+    "filename": "eq-43-nebulizer.jpg",
+    "name": "Nebulizer",
+    "category": "Respiratory",
+    "src": "/equipment-search/eq-43-nebulizer.jpg",
+    "size": 80868
+  },
+  {
+    "filename": "eq-44-nebulizer.jpg",
+    "name": "Nebulizer",
+    "category": "Respiratory",
+    "src": "/equipment-search/eq-44-nebulizer.jpg",
+    "size": 83707
+  },
+  {
+    "filename": "eq-45-blood-glucose-meter.jpg",
+    "name": "Blood Glucose Meter",
+    "category": "Diagnostic",
+    "src": "/equipment-search/eq-45-blood-glucose-meter.jpg",
+    "size": 92848
+  },
+  {
+    "filename": "eq-46-blood-glucose-meter.jpg",
+    "name": "Blood Glucose Meter",
+    "category": "Diagnostic",
+    "src": "/equipment-search/eq-46-blood-glucose-meter.jpg",
+    "size": 215349
+  },
+  {
+    "filename": "eq-47-blood-glucose-meter.jpg",
+    "name": "Blood Glucose Meter",
+    "category": "Diagnostic",
+    "src": "/equipment-search/eq-47-blood-glucose-meter.jpg",
+    "size": 131520
+  },
+  {
+    "filename": "eq-48-blood-glucose-meter.jpg",
+    "name": "Blood Glucose Meter",
+    "category": "Diagnostic",
+    "src": "/equipment-search/eq-48-blood-glucose-meter.jpg",
+    "size": 130945
+  },
+  {
+    "filename": "eq-49-fetal-monitor.jpg",
+    "name": "Fetal Monitor",
+    "category": "Monitoring",
+    "src": "/equipment-search/eq-49-fetal-monitor.jpg",
+    "size": 90993
+  },
+  {
+    "filename": "eq-50-fetal-monitor.jpg",
+    "name": "Fetal Monitor",
+    "category": "Monitoring",
+    "src": "/equipment-search/eq-50-fetal-monitor.jpg",
+    "size": 194980
+  },
+  {
+    "filename": "eq-51-fetal-monitor.jpg",
+    "name": "Fetal Monitor",
+    "category": "Monitoring",
+    "src": "/equipment-search/eq-51-fetal-monitor.jpg",
+    "size": 53647
+  },
+  {
+    "filename": "eq-52-fetal-monitor.png",
+    "name": "Fetal Monitor",
+    "category": "Monitoring",
+    "src": "/equipment-search/eq-52-fetal-monitor.png",
+    "size": 1329820
+  },
+  {
+    "filename": "eq-53-defibrillator.jpg",
+    "name": "Defibrillator",
+    "category": "Cardiac",
+    "src": "/equipment-search/eq-53-defibrillator.jpg",
+    "size": 252893
+  },
+  {
+    "filename": "eq-54-defibrillator.png",
+    "name": "Defibrillator",
+    "category": "Cardiac",
+    "src": "/equipment-search/eq-54-defibrillator.png",
+    "size": 1250156
+  },
+  {
+    "filename": "eq-55-defibrillator.jpg",
+    "name": "Defibrillator",
+    "category": "Cardiac",
+    "src": "/equipment-search/eq-55-defibrillator.jpg",
+    "size": 73260
+  },
+  {
+    "filename": "eq-56-defibrillator.jpg",
+    "name": "Defibrillator",
+    "category": "Cardiac",
+    "src": "/equipment-search/eq-56-defibrillator.jpg",
+    "size": 560930
+  },
+  {
+    "filename": "eq-57-diagnostic-set.png",
+    "name": "Diagnostic Set",
+    "category": "Diagnostic",
+    "src": "/equipment-search/eq-57-diagnostic-set.png",
+    "size": 1652672
+  },
+  {
+    "filename": "eq-58-diagnostic-set.jpg",
+    "name": "Diagnostic Set",
+    "category": "Diagnostic",
+    "src": "/equipment-search/eq-58-diagnostic-set.jpg",
+    "size": 142118
+  },
+  {
+    "filename": "eq-59-diagnostic-set.jpg",
+    "name": "Diagnostic Set",
+    "category": "Diagnostic",
+    "src": "/equipment-search/eq-59-diagnostic-set.jpg",
+    "size": 333527
+  },
+  {
+    "filename": "eq-60-diagnostic-set.jpg",
+    "name": "Diagnostic Set",
+    "category": "Diagnostic",
+    "src": "/equipment-search/eq-60-diagnostic-set.jpg",
+    "size": 38359
+  }
+]

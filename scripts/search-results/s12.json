@@ -1,0 +1,36 @@
+{
+  "success": true,
+  "query": "blood glucose meter glucometer testing",
+  "count": 4,
+  "ranked": false,
+  "results": [
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/0af65231a0e8.jpg",
+      "caption": "",
+      "source": "Healthline",
+      "original_width": "1296px",
+      "original_height": "728px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/339c17490c43.jpg",
+      "caption": "",
+      "source": "Healthcare-Manager.com",
+      "original_width": "1024px",
+      "original_height": "1024px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/5bbde21aac99.jpg",
+      "caption": "",
+      "source": "Diabetic Warehouse",
+      "original_width": "900px",
+      "original_height": "900px"
+    },
+    {
+      "original_url": "https://sfile.chatglm.cn/images-ppt/a797daeaca25.jpg",
+      "caption": "",
+      "source": "Amazon.com",
+      "original_width": "1000px",
+      "original_height": "966px"
+    }
+  ]
+}
