@@ -7,11 +7,11 @@ import { WhatsAppIcon, buildWhatsAppLink, PINO_WHATSAPP_NUMBER } from "@/compone
 import { cn } from "@/lib/utils";
 
 const navLinks = [
-  { href: "#home", label: "Home" },
-  { href: "#services", label: "Services" },
-  { href: "#about", label: "About" },
-  { href: "#gallery", label: "Gallery" },
-  { href: "#contact", label: "Contact" },
+  { href: "/#home", label: "Home" },
+  { href: "/#services", label: "Services" },
+  { href: "/#about", label: "About" },
+  { href: "/gallery", label: "Gallery" },
+  { href: "/#contact", label: "Contact" },
 ];
 
 const quoteWhatsAppUrl = buildWhatsAppLink(
@@ -47,7 +47,7 @@ export function PinoNavbar() {
               : "bg-white/70 backdrop-blur-md shadow-sm shadow-slate-900/5"
           )}
         >
-          <a href="#home" aria-label="PINO Biomedical Solutions home" className="transition-transform hover:scale-105">
+          <a href="/" aria-label="PINO Biomedical Solutions home" className="transition-transform hover:scale-105">
             <PinoLogo variant="dark" />
           </a>
 

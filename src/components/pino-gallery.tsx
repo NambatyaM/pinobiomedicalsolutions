@@ -1,61 +1,22 @@
 "use client";
 
-interface GalleryItem {
-  src: string;
-  alt: string;
-  caption: string;
-  category: string;
-  span?: string;
-}
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
+import { equipment } from "@/lib/equipment";
 
-const galleryItems: GalleryItem[] = [
-  {
-    src: "/images/gallery-1.png",
-    alt: "Close-up of hands using a screwdriver and multimeter to service medical equipment circuitry",
-    caption: "Precision circuitry servicing with diagnostic multimeter",
-    category: "Repair",
-    span: "lg:col-span-2 lg:row-span-2",
-  },
-  {
-    src: "/images/gallery-2.png",
-    alt: "African biomedical engineer installing a new patient monitor in a modern hospital ward",
-    caption: "Patient monitor installation in hospital ward",
-    category: "Installation",
-  },
-  {
-    src: "/images/gallery-3.png",
-    alt: "Technician training hospital nursing staff on how to use a new medical device",
-    caption: "Hands-on training for hospital nursing staff",
-    category: "Training",
-  },
-  {
-    src: "/images/gallery-4.png",
-    alt: "Well-organized biomedical equipment workshop with tools, spare parts, and diagnostic devices",
-    caption: "Organized workshop with tools and spare parts",
-    category: "Workshop",
-    span: "lg:col-span-2",
-  },
-  {
-    src: "/images/gallery-5.png",
-    alt: "Technician performing routine maintenance on an air conditioning unit in a hospital equipment room",
-    caption: "AC maintenance in hospital equipment room",
-    category: "Maintenance",
-  },
-  {
-    src: "/images/gallery-6.png",
-    alt: "Biomedical technician calibrating an ultrasound machine in a hospital radiology department",
-    caption: "Ultrasound machine calibration in radiology",
-    category: "Calibration",
-  },
-];
+// Show 6 featured equipment items on the homepage
+const featuredEquipment = equipment.slice(0, 6);
 
 const categoryColors: Record<string, string> = {
-  Repair: "bg-[#0F7A6E] text-white",
-  Installation: "bg-[#F59E0B] text-white",
-  Training: "bg-[#0F172A] text-white",
-  Workshop: "bg-[#0d9488] text-white",
-  Maintenance: "bg-amber-600 text-white",
-  Calibration: "bg-slate-700 text-white",
+  Diagnostic: "bg-[#0F7A6E] text-white",
+  Imaging: "bg-[#0d9488] text-white",
+  Cardiac: "bg-[#F59E0B] text-white",
+  Laboratory: "bg-[#0F172A] text-white",
+  Dental: "bg-slate-700 text-white",
+  "Surgical Instruments": "bg-amber-600 text-white",
+  Examination: "bg-[#0F7A6E] text-white",
+  Accessories: "bg-slate-600 text-white",
+  "Hospital Furniture": "bg-[#0d9488] text-white",
 };
 
 export function PinoGallery() {
@@ -70,37 +31,39 @@ export function PinoGallery() {
         <div className="mx-auto max-w-3xl text-center reveal">
           <span className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#0F7A6E]/10 to-[#0d9488]/10 px-4 py-1.5 text-sm font-semibold uppercase tracking-wider text-[#0F7A6E] ring-1 ring-inset ring-[#0F7A6E]/15">
             <span className="h-1.5 w-1.5 rounded-full bg-[#0F7A6E]" />
-            Our Work
+            Available Equipment
           </span>
           <h2 className="mt-5 font-heading text-3xl font-extrabold leading-tight text-[#0F172A] sm:text-4xl lg:text-5xl">
-            Biomedical Service in Action
+            Equipment We Service &amp; Supply
           </h2>
           <p className="mt-6 text-lg leading-relaxed text-slate-600">
-            A glimpse into the daily work of our small, dedicated team. From
-            precision circuitry repairs and new equipment installations to staff
-            training and facility maintenance, every project reflects our
-            commitment to keeping healthcare equipment safe, reliable, and ready
-            for patient care.
+            A selection of the biomedical and medical equipment we have
+            available for service, repair, and supply. From diagnostic tools and
+            imaging machines to surgical instruments and examination furniture,
+            our small team has hands-on experience keeping healthcare facilities
+            fully operational.
           </p>
         </div>
 
-        {/* Bento gallery grid */}
-        <div className="mt-16 grid auto-rows-[200px] grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {galleryItems.map((item, idx) => (
+        {/* Featured equipment grid */}
+        <div className="mt-16 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {featuredEquipment.map((item, idx) => (
             <figure
               key={item.src}
-              className={`reveal group relative overflow-hidden rounded-2xl shadow-lg shadow-slate-200/60 ring-1 ring-slate-200/50 ${item.span || ""}`}
+              className="reveal group relative overflow-hidden rounded-2xl shadow-lg shadow-slate-200/60 ring-1 ring-slate-200/50"
               style={{ transitionDelay: `${idx * 70}ms` }}
             >
-              <img
-                src={item.src}
-                alt={item.alt}
-                className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-110"
-                loading="lazy"
-              />
+              <div className="aspect-[4/3] overflow-hidden">
+                <img
+                  src={item.src}
+                  alt={item.alt}
+                  className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-110"
+                  loading="lazy"
+                />
+              </div>
 
               {/* Gradient overlay */}
-              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0F172A]/90 via-[#0F172A]/10 to-transparent opacity-60 transition-opacity duration-300 group-hover:opacity-95" />
+              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0F172A]/90 via-[#0F172A]/10 to-transparent opacity-70 transition-opacity duration-300 group-hover:opacity-95" />
 
               {/* Category badge */}
               <div className="absolute left-3 top-3 z-10">
@@ -109,20 +72,28 @@ export function PinoGallery() {
                 </span>
               </div>
 
-              {/* Caption overlay (desktop) */}
-              <figcaption className="absolute inset-x-0 bottom-0 z-10 translate-y-2 p-4 opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">
-                <div className="flex items-center gap-2">
-                  <span className="h-1 w-6 rounded-full bg-[#F59E0B]" />
-                  <p className="text-sm font-semibold text-white">{item.caption}</p>
-                </div>
-              </figcaption>
-
-              {/* Always-visible caption bar (mobile) */}
-              <figcaption className="absolute inset-x-0 bottom-0 z-10 bg-gradient-to-t from-[#0F172A]/90 to-transparent p-3 sm:hidden">
-                <p className="text-xs font-medium text-white">{item.caption}</p>
+              {/* Caption */}
+              <figcaption className="absolute inset-x-0 bottom-0 z-10 p-5">
+                <h3 className="font-heading text-lg font-bold text-white">
+                  {item.name}
+                </h3>
+                <p className="mt-1 text-sm text-white/80 line-clamp-2">
+                  {item.description}
+                </p>
               </figcaption>
             </figure>
           ))}
+        </div>
+
+        {/* View all equipment CTA */}
+        <div className="reveal mt-12 text-center">
+          <Link
+            href="/gallery"
+            className="group inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#0F7A6E] to-[#0d9488] px-8 py-4 text-base font-bold text-white shadow-lg shadow-[#0F7A6E]/25 transition-all hover:shadow-xl hover:shadow-[#0F7A6E]/40 hover:scale-105"
+          >
+            View Full Equipment Gallery
+            <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1" />
+          </Link>
         </div>
       </div>
     </section>

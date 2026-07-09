@@ -5,7 +5,6 @@ import {
   ShoppingBag,
   Headphones,
   Lightbulb,
-  Wind,
   ArrowUpRight,
   type LucideIcon,
 } from "lucide-react";
@@ -56,14 +55,6 @@ const services: Service[] = [
       "Strategic advisory on equipment procurement planning, lifecycle management, compliance, and technology upgrade roadmaps.",
     features: ["Procurement Planning", "Compliance Guidance", "Technology Roadmaps"],
     accent: "teal",
-  },
-  {
-    icon: Wind,
-    title: "AC Maintenance & Refrigeration",
-    description:
-      "Specialized maintenance for air conditioning systems and refrigeration units critical to hospital operations and equipment rooms.",
-    features: ["AC Servicing", "Refrigeration Repair", "Climate Control"],
-    accent: "amber",
   },
 ];
 
@@ -116,12 +107,8 @@ export function PinoServices() {
           {services.map((service, idx) => {
             const Icon = service.icon;
             const accent = accentStyles[service.accent];
-            const layout =
-              idx === 0 ? "lg:col-span-3"
-              : idx === 1 ? "lg:col-span-3"
-              : idx === 2 ? "lg:col-span-2"
-              : idx === 3 ? "lg:col-span-2"
-              : "lg:col-span-2";
+            // 4 services in a clean 2x2 bento grid
+            const layout = "lg:col-span-3";
 
             return (
               <div

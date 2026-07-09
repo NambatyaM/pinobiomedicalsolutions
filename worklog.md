@@ -157,3 +157,62 @@ Stage Summary:
 - Added floating WhatsApp button visible on all sections after scroll
 - All sections modernized with consistent design language
 - Maintained all WhatsApp integration (+256 741308281), small team messaging, and 5 years/100+ parts stats
+
+---
+Task ID: 5
+Agent: Main Agent (Super Z)
+Task: Remove the climate control/AC service, use the 10 uploaded images as available equipment, and create a dedicated gallery page.
+
+Work Log:
+- Analyzed all 10 uploaded WhatsApp images using VLM to identify each piece of medical equipment:
+  1. Wrist Blood Pressure Monitor (Diagnostic)
+  2. Mobile Ward Screen (Hospital Furniture)
+  3. Surgical Suture Set (Surgical Instruments)
+  4. Gynecological Examination Chair (Examination)
+  5. Dental Chair Unit (Dental)
+  6. Olympus CX43 Microscope (Laboratory)
+  7. Mindray Portable Ultrasound (Imaging)
+  8. ECG/EKG Machine (Cardiac)
+  9. Mindray Ultrasound Machine (Imaging)
+  10. ECG Lead Wires (Accessories)
+- Copied all 10 images to /public/equipment/ with descriptive filenames
+- Created /src/lib/equipment.ts shared data module with Equipment interface, equipment array (10 items with name/category/description), and equipmentCategories list
+- Removed "AC Maintenance & Refrigeration" service from pino-services.tsx:
+  - Removed Wind icon import
+  - Removed the 5th service entry
+  - Adjusted bento layout to 2x2 grid (4 services, each lg:col-span-3)
+- Updated pino-gallery.tsx (homepage section):
+  - Renamed from "Our Work" to "Available Equipment"
+  - Now shows 6 featured equipment items from the shared data module
+  - Each card shows category badge, equipment name, and description
+  - Added "View Full Equipment Gallery" CTA button linking to /gallery
+- Created dedicated /gallery page (src/app/gallery/page.tsx):
+  - Full mesh-gradient header with "Our Available Equipment" title
+  - "Back to Home" link, WhatsApp inquire CTA, item count display
+  - Category filter chips (All + 9 categories) with live filtering
+  - Full 10-item equipment grid with clickable cards
+  - Lightbox modal: clicking any item opens a detailed view with large image, name, description, and "Inquire about this item" WhatsApp button (pre-filled with the specific equipment name)
+  - "Don't see what you need?" CTA strip at the bottom
+  - Includes navbar, footer, and floating WhatsApp button
+- Created /src/app/gallery/layout.tsx with SEO metadata for the gallery page
+- Updated navbar: Gallery link now points to /gallery (dedicated page), other links use /#section format, logo links to /
+- Updated footer: quick links and service links updated with correct paths, removed "AC & Refrigeration" from service links list
+- Fixed categoryColors mapping in both gallery files to use "Surgical Instruments" (matching the data)
+- Ran ESLint — passed with no errors
+- Verified with agent-browser:
+  - Homepage: AC Maintenance removed (4 service cards), equipment gallery shows 6 real equipment images with correct names, all loaded
+  - "View Full Equipment Gallery" button navigates to /gallery
+  - Gallery page: title "Equipment Gallery | PINO Biomedical Solutions", all 10 items render, 10 filter buttons present
+  - Filter "Imaging" correctly shows only 2 ultrasound machines
+  - Filter "All" correctly shows all 10 items
+  - Lightbox modal opens on click, shows equipment name/description, "Inquire about this item" WhatsApp link correctly pre-filled with equipment name
+  - Lightbox closes via Escape or close button
+  - Navbar "Home" link navigates back to /#home
+  - No console errors
+
+Stage Summary:
+- AC Maintenance & Refrigeration service completely removed
+- 10 real equipment photos now used throughout (6 on homepage, 10 on dedicated gallery page)
+- Dedicated /gallery page created with category filtering, lightbox modal, and per-item WhatsApp inquiry
+- Navbar and footer updated with correct cross-page navigation
+- All WhatsApp integration maintained (+256 741308281)

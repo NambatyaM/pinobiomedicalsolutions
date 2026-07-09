@@ -5,11 +5,11 @@ import { PinoLogo } from "@/components/pino-logo";
 import { WhatsAppIcon, buildWhatsAppLink, PINO_WHATSAPP_NUMBER } from "@/components/whatsapp";
 
 const quickLinks = [
-  { href: "#home", label: "Home" },
-  { href: "#services", label: "Services" },
-  { href: "#about", label: "About" },
-  { href: "#gallery", label: "Gallery" },
-  { href: "#contact", label: "Contact" },
+  { href: "/#home", label: "Home" },
+  { href: "/#services", label: "Services" },
+  { href: "/#about", label: "About" },
+  { href: "/gallery", label: "Gallery" },
+  { href: "/#contact", label: "Contact" },
 ];
 
 const serviceLinks = [
@@ -18,7 +18,6 @@ const serviceLinks = [
   "Device Sales & Installation",
   "Technical Support",
   "Biomedical Advisory",
-  "AC & Refrigeration",
 ];
 
 const whatsappUrl = buildWhatsAppLink(
@@ -92,7 +91,7 @@ export function PinoFooter() {
               {serviceLinks.map((service) => (
                 <li key={service}>
                   <a
-                    href="#services"
+                    href="/#services"
                     className="text-sm text-slate-400 transition-colors hover:text-[#0d9488]"
                   >
                     {service}
