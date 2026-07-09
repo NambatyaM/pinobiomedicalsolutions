@@ -9,6 +9,12 @@ import {
   ArrowRight,
   type LucideIcon,
 } from "lucide-react";
+import { WhatsAppIcon, buildWhatsAppLink, PINO_WHATSAPP_NUMBER } from "@/components/whatsapp";
+
+const customQuoteUrl = buildWhatsAppLink(
+  PINO_WHATSAPP_NUMBER,
+  "Hello PINO Biomedical Solutions, I'd like to discuss a custom biomedical equipment solution for my facility."
+);
 
 interface Service {
   icon: LucideIcon;
@@ -142,7 +148,9 @@ export function PinoServices() {
                 requirements.
               </p>
               <a
-                href="#contact"
+                href={customQuoteUrl}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="group/btn mt-6 inline-flex w-fit items-center gap-2 rounded-full bg-[#F59E0B] px-6 py-3 text-sm font-bold text-white transition-all hover:bg-amber-500"
               >
                 Get a Custom Quote

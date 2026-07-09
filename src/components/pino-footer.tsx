@@ -1,7 +1,8 @@
 "use client";
 
-import { Phone, Mail, MapPin, Facebook, Linkedin, Twitter } from "lucide-react";
+import { Phone, Mail, MapPin } from "lucide-react";
 import { PinoLogo } from "@/components/pino-logo";
+import { WhatsAppIcon, buildWhatsAppLink, PINO_WHATSAPP_NUMBER } from "@/components/whatsapp";
 
 const quickLinks = [
   { href: "#home", label: "Home" },
@@ -19,6 +20,11 @@ const serviceLinks = [
   "Biomedical Advisory",
   "AC & Refrigeration",
 ];
+
+const whatsappUrl = buildWhatsAppLink(
+  PINO_WHATSAPP_NUMBER,
+  "Hello PINO Biomedical Solutions, I'd like to connect with you."
+);
 
 export function PinoFooter() {
   return (
@@ -40,19 +46,17 @@ export function PinoFooter() {
               A dedicated small team with 5 years of experience and 100+
               equipment parts serviced across Uganda and East Africa.
             </p>
-            {/* Social icons */}
-            <div className="mt-6 flex gap-3">
-              {[Facebook, Linkedin, Twitter].map((Icon, idx) => (
-                <a
-                  key={idx}
-                  href="#"
-                  aria-label="Social media"
-                  className="flex h-10 w-10 items-center justify-center rounded-lg bg-white/5 text-slate-400 transition-all hover:bg-[#0F7A6E] hover:text-white"
-                >
-                  <Icon className="h-5 w-5" />
-                </a>
-              ))}
-            </div>
+
+            {/* WhatsApp connect */}
+            <a
+              href={whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-6 inline-flex items-center gap-2 rounded-full bg-[#25D366] px-5 py-2.5 text-sm font-bold text-white shadow-lg shadow-green-900/30 transition-all hover:bg-[#1ebe5b]"
+            >
+              <WhatsAppIcon className="h-4 w-4" />
+              Connect with us on WhatsApp
+            </a>
           </div>
 
           {/* Quick links */}
@@ -130,6 +134,20 @@ export function PinoFooter() {
                 >
                   josephchrispine7@gmail.com
                 </a>
+              </li>
+              <li className="flex items-start gap-3">
+                <WhatsAppIcon className="mt-0.5 h-5 w-5 shrink-0 text-[#25D366]" />
+                <div className="flex flex-col">
+                  <a
+                    href={whatsappUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-sm text-slate-400 transition-colors hover:text-[#25D366]"
+                  >
+                    +256 741 308 281
+                  </a>
+                  <span className="text-xs text-slate-500">WhatsApp</span>
+                </div>
               </li>
             </ul>
           </div>

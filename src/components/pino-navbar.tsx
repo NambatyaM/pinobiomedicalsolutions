@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react";
 import { Menu, X, Phone } from "lucide-react";
 import { PinoLogo } from "@/components/pino-logo";
+import { WhatsAppIcon, buildWhatsAppLink, PINO_WHATSAPP_NUMBER } from "@/components/whatsapp";
 import { cn } from "@/lib/utils";
 
 const navLinks = [
@@ -12,6 +13,11 @@ const navLinks = [
   { href: "#gallery", label: "Gallery" },
   { href: "#contact", label: "Contact" },
 ];
+
+const quoteWhatsAppUrl = buildWhatsAppLink(
+  PINO_WHATSAPP_NUMBER,
+  "Hello PINO Biomedical Solutions, I'd like to get a quote for biomedical equipment services."
+);
 
 export function PinoNavbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -50,9 +56,12 @@ export function PinoNavbar() {
               </a>
             ))}
             <a
-              href="#contact"
-              className="inline-flex items-center gap-2 rounded-full bg-[#F59E0B] px-6 py-2.5 text-sm font-bold text-white shadow-md shadow-amber-500/30 transition-all hover:bg-amber-600 hover:shadow-lg hover:shadow-amber-500/40"
+              href={quoteWhatsAppUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 rounded-full bg-[#25D366] px-6 py-2.5 text-sm font-bold text-white shadow-md shadow-green-600/30 transition-all hover:bg-[#1ebe5b] hover:shadow-lg hover:shadow-green-600/40"
             >
+              <WhatsAppIcon className="h-4 w-4" />
               Get a Quote
             </a>
           </div>
@@ -83,10 +92,13 @@ export function PinoNavbar() {
                 </a>
               ))}
               <a
-                href="#contact"
+                href={quoteWhatsAppUrl}
+                target="_blank"
+                rel="noopener noreferrer"
                 onClick={() => setIsOpen(false)}
-                className="mt-2 block rounded-full bg-[#F59E0B] px-6 py-3 text-center text-sm font-bold text-white"
+                className="mt-2 flex items-center justify-center gap-2 rounded-full bg-[#25D366] px-6 py-3 text-center text-sm font-bold text-white"
               >
+                <WhatsAppIcon className="h-4 w-4" />
                 Get a Quote
               </a>
               <a
