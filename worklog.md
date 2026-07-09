@@ -236,3 +236,51 @@ Stage Summary:
 - Phone numbers corrected throughout the site to +256 741 308 281 and +256 767 721 902
 - Upload folder cleaned (source images deleted), all website copies intact
 - Awaiting user to provide real photos of people working to replace the 7 AI-generated images in /public/images/
+
+---
+Task ID: 7
+Agent: Main Agent (Super Z)
+Task: Use the 11 provided ibb.co image URLs as the working biomed photos on the homepage; use the "man standing" image as the lead engineer's photo.
+
+Work Log:
+- Fetched all 11 ibb.co page URLs via curl to extract direct image URLs (i.ibb.co format)
+- Downloaded all 11 images to /public/team/ as team-01.jpg through team-11.jpg
+- Analyzed all 11 images using VLM to identify content:
+  - team-01: Hand holding brass gas regulator (working)
+  - team-02: Oxygen concentrators in boxes (equipment, not a person)
+  - team-03: Mindray ultrasound machine (equipment, not a person)
+  - team-04: Man in yellow shirt at ultrasound (working)
+  - team-05: Person in PPE at lab counter (working)
+  - team-06: Man in blue jacket with Baby CPAP (working)
+  - team-07: Man on ladder doing AC maintenance (working)
+  - team-08: Man in gray polo with medical equipment (working)
+  - team-09: Person fixing a computer (working)
+  - team-10: Person in green scrubs standing (standing, but surgical attire)
+  - team-11: Person in dark jumpsuit standing and smiling next to equipment (BEST lead engineer portrait)
+- Selected team-11 as the lead engineer image (man standing, smiling, professional stance)
+- Updated pino-about.tsx:
+  - Main About image now uses /team/team-11.jpg with name overlay ("Kyanamira Chrispine, Lead Biomedical Technician")
+  - Lead technician card thumbnail now uses /team/team-11.jpg (replaced the Award icon)
+- Created pino-team.tsx: New "Our Team at Work" section with bento grid of 7 working biomed photos (team-01, 04, 05, 06, 07, 08, 09) with captions:
+  - Configuring a portable ultrasound unit
+  - Servicing a neonatal CPAP device
+  - Hands-on equipment repair
+  - Lab equipment maintenance
+  - Gas regulator servicing
+  - On-site facility maintenance
+  - Bench repair of diagnostic unit
+- Added PinoTeam to homepage between About and Gallery sections
+- Deleted old unused AI people images from /public/images/ (no longer referenced)
+- Ran ESLint — passed with no errors
+- Verified with agent-browser:
+  - Lead engineer image (team-11) loads in About main image (419x498) and technician card thumbnail
+  - Team section "The People Behind the Service" renders with all 7 working photos loaded
+  - All captions correct
+  - Phone numbers still correct (+256 741 308 281, +256 767 721 902)
+  - No console errors
+
+Stage Summary:
+- Lead engineer (Kyanamira Chrispine) now shown with real photo (team-11, the man standing) in About section main image and technician card
+- New "Our Team at Work" section on homepage shows 7 real photos of biomed technicians at work
+- Old AI-generated people images deleted; all images are now real client-provided photos
+- team-02 and team-03 (equipment-only shots) excluded from team section as they don't show people

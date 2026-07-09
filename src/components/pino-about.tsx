@@ -66,8 +66,13 @@ export function PinoAbout() {
             <div className="reveal mt-8 overflow-hidden rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
               <div className="flex items-start gap-4">
                 <div className="relative shrink-0">
-                  <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-[#0F7A6E] to-[#0d9488] text-white shadow-lg shadow-[#0F7A6E]/25">
-                    <Award className="h-7 w-7" />
+                  <div className="h-16 w-16 overflow-hidden rounded-2xl ring-2 ring-[#0F7A6E]/20">
+                    <img
+                      src="/team/team-11.jpg"
+                      alt="Kyanamira Chrispine portrait"
+                      className="h-full w-full object-cover"
+                      loading="lazy"
+                    />
                   </div>
                   <div className="absolute -bottom-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full bg-[#F59E0B] ring-2 ring-white">
                     <Sparkles className="h-3 w-3 text-white" />
@@ -117,12 +122,17 @@ export function PinoAbout() {
             {/* Main image with modern frame */}
             <div className="relative overflow-hidden rounded-[2rem] shadow-2xl shadow-slate-300/60 ring-1 ring-slate-200/50">
               <img
-                src="/images/about-technician.png"
-                alt="Professional African biomedical technician inspecting a hospital dialysis machine"
+                src="/team/team-11.jpg"
+                alt="Kyanamira Chrispine, Lead Biomedical Technician at PINO Biomedical Solutions"
                 className="h-full w-full object-cover"
                 loading="lazy"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#0F172A]/50 via-transparent to-transparent" />
+              {/* Name overlay */}
+              <div className="absolute bottom-0 left-0 right-0 p-6">
+                <p className="font-heading text-xl font-bold text-white">Kyanamira Chrispine</p>
+                <p className="text-sm font-semibold text-[#5eead4]">Lead Biomedical Technician</p>
+              </div>
             </div>
 
             {/* Floating experience badge */}

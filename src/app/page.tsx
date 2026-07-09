@@ -4,6 +4,7 @@ import { PinoNavbar } from "@/components/pino-navbar";
 import { PinoHero } from "@/components/pino-hero";
 import { PinoServices } from "@/components/pino-services";
 import { PinoAbout } from "@/components/pino-about";
+import { PinoTeam } from "@/components/pino-team";
 import { PinoGallery } from "@/components/pino-gallery";
 import { PinoWhyChoose } from "@/components/pino-why-choose";
 import { PinoContact } from "@/components/pino-contact";
@@ -20,6 +21,7 @@ export default function Home() {
       <PinoHero />
       <PinoServices />
       <PinoAbout />
+      <PinoTeam />
       <PinoGallery />
       <PinoWhyChoose />
       <PinoContact />
