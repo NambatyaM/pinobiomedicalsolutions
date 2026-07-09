@@ -8,6 +8,7 @@ import { PinoGallery } from "@/components/pino-gallery";
 import { PinoWhyChoose } from "@/components/pino-why-choose";
 import { PinoContact } from "@/components/pino-contact";
 import { PinoFooter } from "@/components/pino-footer";
+import { FloatingWhatsApp } from "@/components/floating-whatsapp";
 import { useReveal } from "@/hooks/use-reveal";
 
 export default function Home() {
@@ -23,6 +24,7 @@ export default function Home() {
       <PinoWhyChoose />
       <PinoContact />
       <PinoFooter />
+      <FloatingWhatsApp />
     </main>
   );
 }

@@ -28,8 +28,13 @@ const whatsappUrl = buildWhatsAppLink(
 
 export function PinoFooter() {
   return (
-    <footer className="bg-[#0F172A] pt-16 pb-8">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <footer className="relative overflow-hidden bg-[#0F172A] pt-20 pb-8">
+      {/* Decorative top gradient */}
+      <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#0d9488]/50 to-transparent" />
+      <div className="pointer-events-none absolute -left-20 top-0 h-72 w-72 rounded-full bg-[#0d9488]/10 blur-[100px]" />
+      <div className="pointer-events-none absolute -right-20 bottom-0 h-72 w-72 rounded-full bg-[#F59E0B]/8 blur-[100px]" />
+
+      <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid gap-10 lg:grid-cols-4">
           {/* Brand column */}
           <div className="lg:col-span-1">
@@ -52,9 +57,9 @@ export function PinoFooter() {
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-6 inline-flex items-center gap-2 rounded-full bg-[#25D366] px-5 py-2.5 text-sm font-bold text-white shadow-lg shadow-green-900/30 transition-all hover:bg-[#1ebe5b]"
+              className="group mt-6 inline-flex items-center gap-2 rounded-full bg-[#25D366] px-5 py-2.5 text-sm font-bold text-white shadow-lg shadow-green-900/30 transition-all hover:bg-[#1ebe5b] hover:scale-105"
             >
-              <WhatsAppIcon className="h-4 w-4" />
+              <WhatsAppIcon className="h-4 w-4 transition-transform group-hover:rotate-12" />
               Connect with us on WhatsApp
             </a>
           </div>
@@ -69,7 +74,7 @@ export function PinoFooter() {
                 <li key={link.href}>
                   <a
                     href={link.href}
-                    className="text-sm text-slate-400 transition-colors hover:text-[#0F7A6E]"
+                    className="text-sm text-slate-400 transition-colors hover:text-[#0d9488]"
                   >
                     {link.label}
                   </a>
@@ -88,7 +93,7 @@ export function PinoFooter() {
                 <li key={service}>
                   <a
                     href="#services"
-                    className="text-sm text-slate-400 transition-colors hover:text-[#0F7A6E]"
+                    className="text-sm text-slate-400 transition-colors hover:text-[#0d9488]"
                   >
                     {service}
                   </a>
@@ -104,33 +109,33 @@ export function PinoFooter() {
             </h4>
             <ul className="mt-4 space-y-4">
               <li className="flex items-start gap-3">
-                <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-[#0F7A6E]" />
+                <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-[#0d9488]" />
                 <span className="text-sm text-slate-400">
                   Kitala, Entebbe, Uganda
                 </span>
               </li>
               <li className="flex items-start gap-3">
-                <Phone className="mt-0.5 h-5 w-5 shrink-0 text-[#0F7A6E]" />
+                <Phone className="mt-0.5 h-5 w-5 shrink-0 text-[#0d9488]" />
                 <div className="flex flex-col">
                   <a
                     href="tel:+256761300281"
-                    className="text-sm text-slate-400 transition-colors hover:text-[#0F7A6E]"
+                    className="text-sm text-slate-400 transition-colors hover:text-[#0d9488]"
                   >
                     +256 761 300281
                   </a>
                   <a
                     href="tel:+256767729102"
-                    className="text-sm text-slate-400 transition-colors hover:text-[#0F7A6E]"
+                    className="text-sm text-slate-400 transition-colors hover:text-[#0d9488]"
                   >
                     +256 767 729102
                   </a>
                 </div>
               </li>
               <li className="flex items-start gap-3">
-                <Mail className="mt-0.5 h-5 w-5 shrink-0 text-[#0F7A6E]" />
+                <Mail className="mt-0.5 h-5 w-5 shrink-0 text-[#0d9488]" />
                 <a
                   href="mailto:josephchrispine7@gmail.com"
-                  className="text-sm text-slate-400 transition-colors hover:text-[#0F7A6E] break-all"
+                  className="text-sm text-slate-400 transition-colors hover:text-[#0d9488] break-all"
                 >
                   josephchrispine7@gmail.com
                 </a>

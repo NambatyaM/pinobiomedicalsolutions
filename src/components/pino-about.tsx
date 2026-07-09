@@ -1,23 +1,24 @@
 "use client";
 
-import { CheckCircle2, Award, MapPin, Users, Wrench } from "lucide-react";
+import { CheckCircle2, Award, MapPin, Users, Wrench, Sparkles } from "lucide-react";
 
 export function PinoAbout() {
   return (
     <section id="about" className="relative overflow-hidden bg-[#F8FAFC] py-24 lg:py-32">
-      {/* Decorative background elements */}
-      <div className="pointer-events-none absolute -left-20 top-20 h-72 w-72 rounded-full bg-[#0F7A6E]/5 blur-3xl" />
-      <div className="pointer-events-none absolute -right-20 bottom-20 h-80 w-80 rounded-full bg-[#F59E0B]/5 blur-3xl" />
+      {/* Decorative */}
+      <div className="pointer-events-none absolute -left-20 top-20 h-72 w-72 rounded-full bg-[#0F7A6E]/6 blur-[100px]" />
+      <div className="pointer-events-none absolute -right-20 bottom-20 h-80 w-80 rounded-full bg-[#F59E0B]/6 blur-[100px]" />
+      <div className="pointer-events-none absolute inset-0 grid-pattern-dark opacity-40" />
 
       <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
           {/* Text column */}
           <div className="reveal-left">
-            <span className="inline-flex items-center gap-2 rounded-full bg-[#0F7A6E]/10 px-4 py-1.5 text-sm font-semibold uppercase tracking-wider text-[#0F7A6E]">
+            <span className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#0F7A6E]/10 to-[#0d9488]/10 px-4 py-1.5 text-sm font-semibold uppercase tracking-wider text-[#0F7A6E] ring-1 ring-inset ring-[#0F7A6E]/15">
               <span className="h-1.5 w-1.5 rounded-full bg-[#0F7A6E]" />
               About Us
             </span>
-            <h2 className="mt-4 font-heading text-3xl font-extrabold leading-tight text-[#0F172A] sm:text-4xl lg:text-5xl">
+            <h2 className="mt-5 font-heading text-3xl font-extrabold leading-tight text-[#0F172A] sm:text-4xl lg:text-5xl">
               A Dedicated Small Team Committed to Healthcare Equipment Reliability
             </h2>
             <p className="mt-6 text-lg leading-relaxed text-slate-600">
@@ -40,7 +41,7 @@ export function PinoAbout() {
             </p>
 
             {/* Stats cards */}
-            <div className="mt-8 grid grid-cols-3 gap-4">
+            <div className="mt-8 grid grid-cols-3 gap-3 sm:gap-4">
               {[
                 { icon: Award, value: "5+", label: "Years Experience" },
                 { icon: Wrench, value: "100+", label: "Parts Serviced" },
@@ -48,24 +49,29 @@ export function PinoAbout() {
               ].map(({ icon: Icon, value, label }) => (
                 <div
                   key={label}
-                  className="rounded-2xl border border-slate-200 bg-white p-4 text-center shadow-sm transition-all hover:shadow-md"
+                  className="reveal-scale group rounded-2xl border border-slate-200 bg-white p-4 text-center shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg hover:shadow-[#0F7A6E]/10"
                 >
-                  <div className="mx-auto mb-2 flex h-10 w-10 items-center justify-center rounded-full bg-[#0F7A6E]/10">
-                    <Icon className="h-5 w-5 text-[#0F7A6E]" />
+                  <div className="mx-auto mb-2 flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-[#0F7A6E]/10 to-[#0d9488]/10 text-[#0F7A6E] transition-transform group-hover:scale-110">
+                    <Icon className="h-5 w-5" />
                   </div>
                   <p className="font-heading text-2xl font-extrabold text-[#0F172A]">
                     {value}
                   </p>
-                  <p className="text-xs text-slate-500">{label}</p>
+                  <p className="text-xs font-medium text-slate-500">{label}</p>
                 </div>
               ))}
             </div>
 
             {/* Lead technician card */}
-            <div className="mt-8 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+            <div className="reveal mt-8 overflow-hidden rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
               <div className="flex items-start gap-4">
-                <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[#0F7A6E] to-[#0a5d54] text-white shadow-lg shadow-teal-600/30">
-                  <Award className="h-7 w-7" />
+                <div className="relative shrink-0">
+                  <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-[#0F7A6E] to-[#0d9488] text-white shadow-lg shadow-[#0F7A6E]/25">
+                    <Award className="h-7 w-7" />
+                  </div>
+                  <div className="absolute -bottom-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full bg-[#F59E0B] ring-2 ring-white">
+                    <Sparkles className="h-3 w-3 text-white" />
+                  </div>
                 </div>
                 <div>
                   <h3 className="font-heading text-lg font-bold text-[#0F172A]">
@@ -108,20 +114,21 @@ export function PinoAbout() {
 
           {/* Image column */}
           <div className="reveal-right relative">
-            <div className="relative overflow-hidden rounded-3xl shadow-2xl shadow-slate-300/60">
+            {/* Main image with modern frame */}
+            <div className="relative overflow-hidden rounded-[2rem] shadow-2xl shadow-slate-300/60 ring-1 ring-slate-200/50">
               <img
                 src="/images/about-technician.png"
                 alt="Professional African biomedical technician inspecting a hospital dialysis machine"
                 className="h-full w-full object-cover"
                 loading="lazy"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0F172A]/40 via-transparent to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#0F172A]/50 via-transparent to-transparent" />
             </div>
 
             {/* Floating experience badge */}
-            <div className="absolute -bottom-6 -left-6 hidden rounded-2xl bg-white p-6 shadow-xl sm:block">
+            <div className="absolute -bottom-6 -left-6 hidden rounded-2xl bg-white p-5 shadow-xl ring-1 ring-slate-100 sm:block float">
               <div className="flex items-center gap-4">
-                <div className="flex h-12 w-12 items-center justify-center rounded-full bg-gradient-to-br from-[#F59E0B] to-amber-600 text-white shadow-lg">
+                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-br from-[#F59E0B] to-amber-600 text-white shadow-lg">
                   <Award className="h-6 w-6" />
                 </div>
                 <div>
@@ -134,9 +141,9 @@ export function PinoAbout() {
             </div>
 
             {/* Floating parts badge */}
-            <div className="absolute -top-4 -right-4 hidden rounded-2xl bg-gradient-to-br from-[#0F7A6E] to-[#0a5d54] p-5 text-white shadow-xl sm:block">
+            <div className="absolute -top-4 -right-4 hidden rounded-2xl bg-gradient-to-br from-[#0F7A6E] to-[#0d9488] p-5 text-white shadow-xl sm:block float-delayed">
               <div className="flex items-center gap-3">
-                <Wrench className="h-8 w-8 text-[#F59E0B]" />
+                <Wrench className="h-7 w-7 text-[#F59E0B]" />
                 <div>
                   <p className="font-heading text-2xl font-extrabold">100+</p>
                   <p className="text-xs text-white/80">Parts Serviced</p>
@@ -145,7 +152,8 @@ export function PinoAbout() {
             </div>
 
             {/* Decorative ring */}
-            <div className="absolute -right-8 -bottom-8 h-32 w-32 rounded-full border-4 border-[#0F7A6E]/20" />
+            <div className="absolute -right-8 -bottom-8 h-32 w-32 rounded-full border-4 border-[#0F7A6E]/15" />
+            <div className="absolute -left-6 -top-6 h-20 w-20 rounded-full border-4 border-[#F59E0B]/15" />
           </div>
         </div>
       </div>
