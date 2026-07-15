@@ -1,8 +1,10 @@
 "use client";
 
-import { CheckCircle2, Award, MapPin, Users, Wrench, Sparkles } from "lucide-react";
+import { useState } from "react";
+import { CheckCircle2, Award, MapPin, Users, Wrench, Sparkles, X, ShieldCheck, ExternalLink } from "lucide-react";
 
 export function PinoAbout() {
+  const [showCertificate, setShowCertificate] = useState(false);
   return (
     <section id="about" className="relative overflow-hidden bg-[#F8FAFC] py-24 lg:py-32">
       {/* Decorative */}
@@ -78,7 +80,7 @@ export function PinoAbout() {
                     <Sparkles className="h-3 w-3 text-white" />
                   </div>
                 </div>
-                <div>
+                <div className="flex-1">
                   <h3 className="font-heading text-lg font-bold text-[#0F172A]">
                     Kyanamira Chrispine
                   </h3>
@@ -92,6 +94,46 @@ export function PinoAbout() {
                     and continuous learning drives our service quality every
                     single day.
                   </p>
+                </div>
+              </div>
+
+              {/* Certificate showcase */}
+              <div className="mt-5 rounded-2xl border border-[#0F7A6E]/15 bg-gradient-to-br from-[#0F7A6E]/5 to-[#0d9488]/5 p-5">
+                <div className="flex items-start gap-4">
+                  {/* Certificate thumbnail */}
+                  <button
+                    onClick={() => setShowCertificate(true)}
+                    className="group relative h-24 w-32 shrink-0 overflow-hidden rounded-lg border-2 border-[#0F7A6E]/20 shadow-md transition-all hover:border-[#0F7A6E] hover:shadow-lg"
+                    aria-label="View certificate"
+                  >
+                    <img
+                      src="/team/certificate.jpg"
+                      alt="Biomedical Engineering Certificate of Completion"
+                      className="h-full w-full object-cover"
+                      loading="lazy"
+                    />
+                    <div className="absolute inset-0 flex items-center justify-center bg-[#0F172A]/0 transition-colors group-hover:bg-[#0F172A]/40">
+                      <ExternalLink className="h-5 w-5 text-white opacity-0 transition-opacity group-hover:opacity-100" />
+                    </div>
+                  </button>
+                  {/* Certificate details */}
+                  <div className="flex-1">
+                    <div className="flex items-center gap-2">
+                      <ShieldCheck className="h-4 w-4 text-[#0F7A6E]" />
+                      <p className="text-xs font-bold uppercase tracking-wider text-[#0F7A6E]">
+                        Certified Professional
+                      </p>
+                    </div>
+                    <p className="mt-1.5 text-sm font-bold text-[#0F172A]">
+                      Certificate of Completion — Biomedical Engineering
+                    </p>
+                    <p className="mt-1 text-xs leading-relaxed text-slate-600">
+                      Issued by <span className="font-semibold">Amalthea Trust Engineering Training, UK</span> in collaboration with <span className="font-semibold">Kyambogo University</span>. Completed modules: Safe Use of Electrical &amp; Medical Equipment, Electrical Safety Testing of Medical Devices, Introduction to Medical Gasses, and Anaesthetic Machine.
+                    </p>
+                    <p className="mt-1.5 text-xs font-medium text-slate-400">
+                      Awarded 27th February 2026
+                    </p>
+                  </div>
                 </div>
               </div>
             </div>
@@ -167,6 +209,32 @@ export function PinoAbout() {
           </div>
         </div>
       </div>
+
+      {/* Certificate lightbox modal */}
+      {showCertificate && (
+        <div
+          className="fixed inset-0 z-[70] flex items-center justify-center bg-[#0F172A]/90 p-4 backdrop-blur-sm"
+          onClick={() => setShowCertificate(false)}
+        >
+          <button
+            className="absolute right-6 top-6 flex h-11 w-11 items-center justify-center rounded-full bg-white/10 text-white transition-colors hover:bg-white/20"
+            onClick={() => setShowCertificate(false)}
+            aria-label="Close certificate"
+          >
+            <X className="h-6 w-6" />
+          </button>
+          <div
+            className="relative max-h-[90vh] w-full max-w-2xl overflow-auto rounded-2xl bg-white shadow-2xl"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <img
+              src="/team/certificate.jpg"
+              alt="Biomedical Engineering Certificate of Completion — Kyanamira Chrispine"
+              className="w-full"
+            />
+          </div>
+        </div>
+      )}
     </section>
   );
 }

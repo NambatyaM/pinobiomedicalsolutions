@@ -328,3 +328,40 @@ Stage Summary:
 - Gallery now has 40 total items across 16 categories
 - All images are different from each other and cover a wide range of equipment types
 - Homepage shows 8 featured items, full gallery page shows all 40 with working category filters
+
+---
+Task ID: 9
+Agent: Main Agent (Super Z)
+Task: Add the lead Biomedical technician's certificate from ibb.co link to the website.
+
+Work Log:
+- Fetched ibb.co page (https://ibb.co/6RhqRWk3) to extract direct image URL
+- Downloaded certificate image to /public/team/certificate.jpg (95KB)
+- Analyzed certificate with VLM:
+  - Certificate of Completion in Biomedical Engineering
+  - Awarded to: Kyanamira Chrispine
+  - Issued by: Amalthea Trust Engineering Training, UK (in collaboration with Kyambogo University)
+  - Date: 27th February 2026
+  - Modules: Safe Use of Electrical & Medical Equipment, Electrical Safety Testing of Medical Devices, Introduction to Medical Gasses, Anaesthetic Machine
+  - Signatories: Jaswant Bilkhu (Amalthea Trust), Dr. Abel Kamagara (Head of Department - DEEE)
+- Updated pino-about.tsx:
+  - Added useState import and showCertificate state for lightbox
+  - Added ShieldCheck, ExternalLink, X icon imports
+  - Added a "Certificate showcase" sub-section inside the lead technician card with:
+    - Clickable certificate thumbnail (with hover overlay showing ExternalLink icon)
+    - "Certified Professional" badge with ShieldCheck icon
+    - Certificate title, issuing organizations, modules completed, and date
+  - Added a lightbox modal that opens when thumbnail is clicked — shows full certificate image with close button and Escape key support
+- Ran ESLint — passed with no errors
+- Verified with agent-browser:
+  - Certificate image loads in About section (809x1080)
+  - "Certificate of Completion", "Amalthea Trust", "Kyambogo University", "27th February 2026" all present
+  - "View certificate" button exists
+  - Clicking thumbnail opens lightbox modal with full certificate image
+  - Close button works
+  - No console errors
+
+Stage Summary:
+- Lead Biomedical Technician's certificate now displayed in the About section with full details (issuing org, modules, date)
+- Clickable thumbnail opens a lightbox modal showing the full certificate image
+- Certificate: Amalthea Trust Engineering Training, UK + Kyambogo University, Biomedical Engineering, 27th Feb 2026
